@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Rajeb Boussetta — Growth &amp; Digital Transformation Strategist</title>
+<meta name="description" content="Ahmed Rajeb Boussetta — Marketing &amp; Growth Strategist. Performance Marketing, CRM &amp; Automation, SEO, B2B Sales Strategy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">AB<span class="dot">.</span></a>
+  <nav class="nav__links">
+    <a href="#who" data-nav>Who</a>
+    <a href="#role" data-nav>Role</a>
+    <a href="#journey" data-nav>Journey</a>
+    <a href="#work" data-nav>Work</a>
+    <a href="#stack" data-nav>Stack</a>
+    <a href="#edu" data-nav>Edu</a>
+    <a href="#contact" data-nav>Contact</a>
+  </nav>
+  <div class="nav__meta">
+    <span class="pulse-dot"></span>
+    <span id="dohaClock">Doha · --:--</span>
+  </div>
+  <button class="nav__burger" id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero__grid"></div>
+  <div class="particles" id="particlesHero"></div>
+  <svg class="hero__growthline" viewBox="0 0 1440 800" preserveAspectRatio="none">
+    <path id="growthPath" d="M -50 650 L 150 650 L 320 480 L 480 560 L 650 260 L 820 360 L 1000 120 L 1180 220 L 1500 40" />
+  </svg>
+
+  <div class="hero__content">
+    <div class="hero__inner">
+      <p class="eyebrow reveal">STRATEGIST <span class="sep">//</span> INTEGRATOR <span class="sep">//</span> EXECUTOR</p>
+      <h1 class="hero__name reveal">
+        <span class="line">Ahmed Rajeb</span>
+        <span class="line accent">Boussetta</span>
+      </h1>
+      <h2 class="hero__role reveal">Marketing &amp; Growth Strategist</h2>
+
+      <div class="chip-row reveal">
+        <span class="chip">Performance Marketing</span>
+        <span class="chip">Account Strategy</span>
+        <span class="chip">SEO &amp; SEA</span>
+        <span class="chip">CRM &amp; Automation</span>
+        <span class="chip">B2B Sales</span>
+      </div>
+
+      <div class="hero__cta reveal">
+        <a href="#work" class="btn btn--primary">View Case Studies <span class="arrow">→</span></a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="profile-card tilt-card reveal">
+      <div class="portrait-frame">
+        <div class="portrait-glow"></div>
+        <svg class="portrait-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" /></svg>
+        <span class="frame-tick tick-tl"></span>
+        <span class="frame-tick tick-tr"></span>
+        <span class="frame-tick tick-bl"></span>
+        <span class="frame-tick tick-br"></span>
+        <img src="assets/profile.png" alt="Ahmed Rajeb Boussetta" class="portrait-img" />
+      </div>
+
+      <div class="profile-location">
+        <span class="pulse-dot"></span>
+        <span>Doha, Qatar</span>
+        <span class="profile-gmt">GMT+3</span>
+      </div>
+
+      <div class="profile-stats">
+        <div class="profile-stat">
+          <div class="profile-stat__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div class="profile-stat__copy">
+            <span class="profile-stat__num" data-count="2" data-prefix="$" data-suffix="M">$0M</span>
+            <span class="profile-stat__label">Ad Revenue Managed — Cognizant × Snapchat</span>
+          </div>
+        </div>
+        <div class="profile-stat">
+          <div class="profile-stat__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          </div>
+          <div class="profile-stat__copy">
+            <span class="profile-stat__num" data-count="7" data-suffix="+">0+</span>
+            <span class="profile-stat__label">Years in Digital Growth — Europe &amp; MENA</span>
+          </div>
+        </div>
+        <div class="profile-stat">
+          <div class="profile-stat__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19h16M4 19V9l5-4 5 4v10M9 19v-6h5v6"/></svg>
+          </div>
+          <div class="profile-stat__copy">
+            <span class="profile-stat__num" data-count="3">0</span>
+            <span class="profile-stat__label">Major B2B Case Studies</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span></span> Scroll</div>
+</section>
+
+<!-- ================= WHO I AM ================= -->
+<section class="section" id="who">
+  <div class="section__head reveal">
+    <span class="tag-label">01 · WHO_I_AM</span>
+    <h2>Growth &amp; Digital Transformation<br>Strategist</h2>
+  </div>
+
+  <div class="who__layout">
+    <div class="who__text reveal">
+      <p>7+ years spanning industrial, e-commerce, SaaS, medical devices, and B2B tech — I turn complex marketing challenges into scalable, revenue-driving systems.</p>
+      <p>Most recently, I managed and grew a <strong>$2M Snapchat advertiser portfolio</strong> across the MENA region at Cognizant.</p>
+      <div class="industry-row">
+        <span>Industrial</span><span>E-commerce</span><span>SaaS</span><span>Medical</span><span>B2B Tech</span>
+      </div>
+    </div>
+
+    <div class="pillar-grid">
+      <div class="pillar-card tilt-card reveal">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 15l4-4 3 3 6-7"/></svg>
+        </div>
+        <span class="pillar-tag">MODULE_01</span>
+        <h3>Performance Marketing</h3>
+        <p>Google Ads, Meta, Snapchat, LinkedIn — built to convert.</p>
+      </div>
+      <div class="pillar-card tilt-card reveal">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M8 7.4L11 16M16 7.4L13 16M8.4 6h7.2"/></svg>
+        </div>
+        <span class="pillar-tag">MODULE_02</span>
+        <h3>CRM &amp; Automation</h3>
+        <p>Zoho, HubSpot, n8n, Zapier — end-to-end flows.</p>
+      </div>
+      <div class="pillar-card tilt-card reveal">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </div>
+        <span class="pillar-tag">MODULE_03</span>
+        <h3>SEO &amp; Digital Growth</h3>
+        <p>On-page, technical, and content-driven acquisition.</p>
+      </div>
+      <div class="pillar-card tilt-card reveal">
+        <div class="pillar-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20V10M4 10l4-6 4 4 4-5 4 7"/><circle cx="20" cy="9" r="1.6"/></svg>
+        </div>
+        <span class="pillar-tag">MODULE_04</span>
+        <h3>B2B Sales Strategy</h3>
+        <p>Account strategy, NRR, lead scoring, outbound.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CURRENT ROLE ================= -->
+<section class="section section--dark" id="role">
+  <div class="section__head reveal">
+    <span class="tag-label">02 · CAREER_HIGHLIGHT</span>
+    <h2>Deployment Log — Completed</h2>
+  </div>
+
+  <div class="status-panel reveal">
+    <div class="status-panel__top">
+      <div class="status-live status-live--done"><span class="status-check">✓</span> COMPLETED</div>
+      <div class="status-title">
+        <h3>Snapchat Account Strategist — Senior SME &amp; Team Lead</h3>
+        <p>Cognizant — Snap Pilot Team, MENA Region &nbsp;|&nbsp; September 2025 – 2026</p>
+      </div>
+    </div>
+
+    <div class="status-stats">
+      <div class="stat-block"><span class="stat-num" data-count="2" data-prefix="$" data-suffix="M">$0M</span><span class="stat-label">Ad Revenue Portfolio Managed &amp; Grown</span></div>
+      <div class="stat-block"><span class="stat-num" data-count="200" data-suffix="+">0+</span><span class="stat-label">Snapchat Advertiser Accounts</span></div>
+      <div class="stat-block"><span class="stat-num-text">#1</span><span class="stat-label">Top Performer Since Day 1</span></div>
+      <div class="stat-block"><span class="stat-num-text">MENA</span><span class="stat-label">Regional Scope</span></div>
+    </div>
+
+    <div class="status-body">
+      <div class="status-list">
+        <h4>Key Responsibilities &amp; Achievements</h4>
+        <ul class="check-list">
+          <li>Managed and grew a $2M advertising revenue portfolio across 200+ Snapchat advertiser accounts in MENA</li>
+          <li>Led the Snap pilot team in Tunisia, guiding execution from launch through transition into full-scale regional expansion</li>
+          <li>Drove client retention via strategic engagement — L30 Retention, Net Revenue Retention (NRR), and engagement KPIs</li>
+          <li>Maintained #1 Top Performer status consistently from pilot start through expansion phase</li>
+        </ul>
+      </div>
+      <div class="kpi-focus">
+        <h4>Focus KPIs</h4>
+        <div class="chip-row chip-row--vert">
+          <span class="chip chip--outline">L30 Retention</span>
+          <span class="chip chip--outline">NRR</span>
+          <span class="chip chip--outline">Engagement Rate</span>
+          <span class="chip chip--outline">Portfolio Growth</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAREER JOURNEY ================= -->
+<section class="section" id="journey">
+  <div class="section__head reveal">
+    <span class="tag-label">03 · CAREER_JOURNEY</span>
+    <h2>Flight Path</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline__line"><div class="timeline__fill" id="timelineFill"></div></div>
+
+    <div class="tl-item reveal">
+      <div class="tl-year">2025–2026</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card tilt-card">
+        <h3>Cognizant / Snapchat</h3>
+        <p class="tl-role">Account Strategist — Senior SME &amp; Team Lead</p>
+        <p class="tl-desc">$2M portfolio · 200+ accounts · #1 Top Performer · MENA</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2024–2025</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card tilt-card">
+        <h3>ZUM-IT</h3>
+        <p class="tl-role">Digital Marketing Specialist</p>
+        <p class="tl-desc">ISO 9001 · Brand development · B2B marketing</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2023–2024</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card tilt-card">
+        <h3>SmartTech EAM</h3>
+        <p class="tl-role">Sales &amp; Marketing Manager</p>
+        <p class="tl-desc">IBM Maximo · Red Hat · 120+ event leads</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2021–2023</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card tilt-card">
+        <h3>Timelapse Agency</h3>
+        <p class="tl-role">Chief Marketing &amp; BizDev Officer</p>
+        <p class="tl-desc">Multi-sector · Europe / USA / Canada · CRM</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-year">2020–2021</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card tilt-card">
+        <h3>Astrolab · Medilife</h3>
+        <p class="tl-role">Digital Marketing Manager / Web</p>
+        <p class="tl-desc">UK &amp; Gulf markets · Google Ads · SEO · E-commerce</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CASE STUDIES ================= -->
+<section class="section section--dark" id="work">
+  <div class="section__head reveal">
+    <span class="tag-label">04 · SELECTED_WORK</span>
+    <h2>Deployment Reports</h2>
+  </div>
+
+  <div class="case-list">
+
+    <!-- CASE 01 -->
+    <article class="case-card tilt-card reveal">
+      <div class="case-card__head">
+        <span class="case-num">01 / 03</span>
+        <h3>EBS Espima Business School</h3>
+        <p class="case-sub">CRM &amp; Automation Transformation</p>
+      </div>
+
+      <div class="case-tabs" data-case="1">
+        <button class="case-tab is-active" data-tab="challenge">Challenge</button>
+        <button class="case-tab" data-tab="solution">Solution</button>
+        <button class="case-tab" data-tab="results">Results</button>
+      </div>
+
+      <div class="case-panels" data-case-panels="1">
+        <div class="case-panel is-active" data-panel="challenge">
+          <ul>
+            <li>Disparate leads from Facebook, Instagram, WhatsApp &amp; web forms</li>
+            <li>Manual follow-up → slow response &amp; low lead quality</li>
+            <li>No central dashboard or segmentation → wasted budget</li>
+          </ul>
+        </div>
+        <div class="case-panel" data-panel="solution">
+          <ul>
+            <li>Unified Zoho CRM ecosystem: all channels → single pipeline</li>
+            <li>Lead scoring &amp; segmentation by program and behavior</li>
+            <li>Multi-step email / WhatsApp automation for every scenario</li>
+          </ul>
+        </div>
+        <div class="case-panel" data-panel="results">
+          <div class="result-grid">
+            <div><span class="stat-num" data-count="100" data-suffix="%">0%</span><label>Lead Centralization → Zoho</label></div>
+            <div><span class="stat-num" data-count="40" data-prefix="+" data-suffix="%">+0%</span><label>High-Quality Leads</label></div>
+            <div><span class="stat-num" data-count="95" data-suffix="%">0%</span><label>Faster Follow-Up</label></div>
+            <div><span class="stat-num" data-count="25" data-prefix="+" data-suffix="%">+0%</span><label>Form Submissions</label></div>
+            <div><span class="stat-num" data-count="18" data-prefix="+" data-suffix="pt">+0pt</span><label>MQL→SQL Conversion</label></div>
+          </div>
+          <p class="case-note">Dormant leads reactivated at 25% with urgency + social proof — MQL→SQL jumped from 20% to 38%.</p>
+        </div>
+      </div>
+      <div class="case-tools">Tools: Zoho CRM · Zapier · n8n · Meta Ads API · WhatsApp API</div>
+    </article>
+
+    <!-- CASE 02 -->
+    <article class="case-card tilt-card reveal">
+      <div class="case-card__head">
+        <span class="case-num">02 / 03</span>
+        <h3>ZUM-IT / ZumConnect</h3>
+        <p class="case-sub">Brand Development, ISO 9001 &amp; B2B Marketing</p>
+      </div>
+
+      <div class="case-tabs" data-case="2">
+        <button class="case-tab is-active" data-tab="challenge">Brand</button>
+        <button class="case-tab" data-tab="solution">ISO 9001</button>
+        <button class="case-tab" data-tab="results">Go-to-Market</button>
+      </div>
+
+      <div class="case-panels" data-case-panels="2">
+        <div class="case-panel is-active" data-panel="challenge">
+          <ul>
+            <li>Named &amp; positioned ZumConnect from scratch</li>
+            <li>3 naming workshops · 20+ options evaluated</li>
+            <li>Full visual identity: logo, colors, typography</li>
+            <li>Messaging for CIO / procurement personas</li>
+          </ul>
+        </div>
+        <div class="case-panel" data-panel="solution">
+          <ul>
+            <li>Led full marketing &amp; sales ISO 9001 mapping</li>
+            <li>0 non-conformities in mock audit</li>
+            <li>35% reduction in process errors post-launch</li>
+            <li>SOPs, version control &amp; audit-ready docs</li>
+          </ul>
+        </div>
+        <div class="case-panel" data-panel="results">
+          <ul>
+            <li>4-phase roadmap: Awareness → Advocacy</li>
+            <li>75,000+ LinkedIn impressions in Phase 1</li>
+            <li>110% of MQL target met in Phase 2</li>
+            <li>Cross-border partnership with P2I (NL)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="result-grid result-grid--strip">
+        <div><span class="stat-num-text">4 Wks</span><label>Brand Launch</label></div>
+        <div><span class="stat-num" data-count="90" data-suffix="%">0%</span><label>Pilot User Approval</label></div>
+        <div><span class="stat-num" data-count="150" data-prefix="+" data-suffix="%">+0%</span><label>LinkedIn Followers</label></div>
+        <div><span class="stat-num" data-count="150" data-suffix="+">0+</span><label>Pages of Sales Collateral</label></div>
+        <div><span class="stat-num" data-count="18" data-prefix="+" data-suffix="%">+0%</span><label>Campaign ROI QoQ</label></div>
+      </div>
+      <div class="case-tools">Focus: Brand Architecture · ISO 9001 Process Design · B2B Go-to-Market</div>
+    </article>
+
+    <!-- CASE 03 -->
+    <article class="case-card tilt-card reveal">
+      <div class="case-card__head">
+        <span class="case-num">03 / 03</span>
+        <h3>SmartTech EAM</h3>
+        <p class="case-sub">From Fragmented Data to Scalable B2B Demand</p>
+      </div>
+
+      <div class="case-tabs" data-case="3">
+        <button class="case-tab is-active" data-tab="challenge">Enablement</button>
+        <button class="case-tab" data-tab="solution">Outreach</button>
+        <button class="case-tab" data-tab="results">Results</button>
+      </div>
+
+      <div class="case-panels" data-case-panels="3">
+        <div class="case-panel is-active" data-panel="challenge">
+          <ul>
+            <li>IBM Maximo certified · CARL Berger-Levrault mastery · Red Hat Marketplace listing</li>
+            <li>2,000+ CRM records cleaned · 4–6 industry/role cohorts · LinkedIn matched audiences</li>
+          </ul>
+        </div>
+        <div class="case-panel" data-panel="solution">
+          <ul>
+            <li>SEO &amp; Paid: +45% organic traffic · 4.8% LinkedIn CTR · CPC reduced by 35%</li>
+            <li>Event Activation — Petro Africa: 120+ leads · 25 demos · 5 closed clients</li>
+            <li>Outbound Acceleration: 800+ prospects reached · 20 MQLs · 8 live demos via Apollo sequences</li>
+          </ul>
+        </div>
+        <div class="case-panel" data-panel="results">
+          <div class="result-grid">
+            <div><span class="stat-num" data-count="45" data-prefix="+" data-suffix="%">+0%</span><label>Organic Traffic in 3 Months</label></div>
+            <div><span class="stat-num" data-count="4.8" data-suffix="%">0%</span><label>LinkedIn CTR</label></div>
+            <div><span class="stat-num" data-count="35" data-prefix="-" data-suffix="%">-0%</span><label>Cost Per Click</label></div>
+            <div><span class="stat-num" data-count="120" data-suffix="+">0+</span><label>Event Leads</label></div>
+            <div><span class="stat-num" data-count="5">0</span><label>Major Clients Closed</label></div>
+          </div>
+        </div>
+      </div>
+      <div class="case-tools">Tools: IBM Maximo · Red Hat Marketplace · Apollo · SEMrush · LinkedIn Ads</div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ================= SKILLS & TOOLSTACK ================= -->
+<section class="section" id="stack">
+  <div class="section__head reveal">
+    <span class="tag-label">05 · SKILLS_&amp;_TOOLSTACK</span>
+    <h2>The Stack</h2>
+  </div>
+
+  <div class="stack-grid">
+    <div class="stack-cat reveal">
+      <h3>Digital Marketing &amp; Ads</h3>
+      <div class="chip-row">
+        <span class="chip">Google Ads</span><span class="chip">Meta Ads (FB/IG)</span><span class="chip">Snapchat Ads</span><span class="chip">LinkedIn Ads</span><span class="chip">Email Marketing</span><span class="chip">SEO / SEA</span><span class="chip">Google Analytics</span>
+      </div>
+    </div>
+    <div class="stack-cat reveal">
+      <h3>CRM &amp; Automation</h3>
+      <div class="chip-row">
+        <span class="chip">Zoho CRM</span><span class="chip">HubSpot</span><span class="chip">Salesforce</span><span class="chip">n8n</span><span class="chip">Zapier</span><span class="chip">Zoho Campaigns</span><span class="chip">Zoho Flow</span>
+      </div>
+    </div>
+    <div class="stack-cat reveal">
+      <h3>B2B Sales &amp; Strategy</h3>
+      <div class="chip-row">
+        <span class="chip">Account Strategy</span><span class="chip">NRR / Retention KPIs</span><span class="chip">Lead Scoring</span><span class="chip">Apollo Outbound</span><span class="chip">Sales Enablement</span><span class="chip">ISO 9001 Processes</span>
+      </div>
+    </div>
+    <div class="stack-cat reveal">
+      <h3>Tech &amp; Development</h3>
+      <div class="chip-row">
+        <span class="chip">WordPress</span><span class="chip">SEMrush</span><span class="chip">Google Search Console</span><span class="chip">IBM Maximo</span><span class="chip">Infor CloudSuite</span><span class="chip">Red Hat Marketplace</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee reveal">
+    <div class="marquee__track">
+      <span>Google Ads</span><span>Meta Ads</span><span>Snapchat Ads</span><span>LinkedIn Ads</span><span>Zoho CRM</span><span>HubSpot</span><span>n8n</span><span>Zapier</span><span>SEMrush</span><span>Apollo</span><span>IBM Maximo</span><span>WordPress</span>
+      <span>Google Ads</span><span>Meta Ads</span><span>Snapchat Ads</span><span>LinkedIn Ads</span><span>Zoho CRM</span><span>HubSpot</span><span>n8n</span><span>Zapier</span><span>SEMrush</span><span>Apollo</span><span>IBM Maximo</span><span>WordPress</span>
+    </div>
+  </div>
+
+  <div class="lang-panel reveal">
+    <h3>Languages</h3>
+    <div class="lang-row">
+      <div class="lang-item">
+        <div class="lang-top"><span>Arabic</span><span class="lang-level">Native</span></div>
+        <div class="lang-bar"><div class="lang-fill" style="--w:100%"></div></div>
+      </div>
+      <div class="lang-item">
+        <div class="lang-top"><span>English</span><span class="lang-level">C2</span></div>
+        <div class="lang-bar"><div class="lang-fill" style="--w:96%"></div></div>
+      </div>
+      <div class="lang-item">
+        <div class="lang-top"><span>French</span><span class="lang-level">C2</span></div>
+        <div class="lang-bar"><div class="lang-fill" style="--w:96%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION & CERTS ================= -->
+<section class="section section--dark" id="edu">
+  <div class="section__head reveal">
+    <span class="tag-label">06 · EDUCATION_&amp;_CERTIFICATIONS</span>
+    <h2>Foundations</h2>
+  </div>
+
+  <div class="edu-grid">
+    <div class="edu-card tilt-card reveal">
+      <span class="edu-year">2020–2022</span>
+      <h3>Master's Degree — E-Business Management</h3>
+      <p>EPI International Multidisciplinary School, Sousse</p>
+    </div>
+    <div class="edu-card tilt-card reveal">
+      <span class="edu-year">2017–2020</span>
+      <h3>Applied Degree — Multimedia &amp; Web Development</h3>
+      <p>Higher Institute of Technological Studies, Kélibia</p>
+    </div>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-card tilt-card reveal">
+      <span class="cert-icon">✓</span>
+      <h4>IBM Maximo Application Suite Sales Foundation</h4>
+      <p>IBM · 2024</p>
+    </div>
+    <div class="cert-card tilt-card reveal">
+      <span class="cert-icon">✓</span>
+      <h4>ESB — Entrepreneurship &amp; Small Business</h4>
+      <p>Certiport / Pearson VUE · 2023</p>
+    </div>
+    <div class="cert-card tilt-card reveal">
+      <span class="cert-icon">✓</span>
+      <h4>CCNA Cybersecurity Operations</h4>
+      <p>Cisco Networking Academy · 2020</p>
+    </div>
+    <div class="cert-card tilt-card reveal">
+      <span class="cert-icon">✓</span>
+      <h4>Android Development</h4>
+      <p>Orange Tunisia · 2019</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="hero__grid"></div>
+  <div class="particles" id="particlesContact"></div>
+  <div class="contact__inner">
+    <span class="tag-label reveal">07 · LET'S_CONNECT</span>
+    <h2 class="contact__headline reveal">LET'S BUILD<br><span class="accent">SOMETHING GREAT</span><br>TOGETHER</h2>
+    <p class="contact__sub reveal">Ready to bring growth strategy, CRM mastery, and data-driven execution to your team.</p>
+
+    <div class="contact__links reveal">
+      <a href="mailto:boussetta.ahmed.rajeb@gmail.com" class="contact__row">
+        <span>Email</span>
+        <span class="contact__value">boussetta.ahmed.rajeb@gmail.com</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="tel:+21655047275" class="contact__row">
+        <span>Phone (TN)</span>
+        <span class="contact__value">(+216) 55 047 275</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="tel:+97474769978" class="contact__row">
+        <span>Phone (QA)</span>
+        <span class="contact__value">(+974) 7476 9978</span>
+        <span class="arrow">→</span>
+      </a>
+      <a href="https://linkedin.com/in/boussetta-ahmed-rajeb" target="_blank" rel="noopener" class="contact__row">
+        <span>LinkedIn</span>
+        <span class="contact__value">linkedin.com/in/boussetta-ahmed-rajeb</span>
+        <span class="arrow">→</span>
+      </a>
+      <div class="contact__row contact__row--static">
+        <span>Location</span>
+        <span class="contact__value">Doha, Qatar</span>
+        <span class="pulse-dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>Ahmed Rajeb Boussetta © 2026</span>
+    <span>Designed &amp; built as a living growth dashboard</span>
+  </footer>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
